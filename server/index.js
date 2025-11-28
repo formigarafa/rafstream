@@ -1,9 +1,9 @@
-module.exports = function(app) {
+module.exports = function(app) {autorice eliasnew091@gmail.com coregir error.
   var globSync   = require('glob').sync;
-  var bodyParser = require('body-parser');
+  var bodyParser = require('body parser');
   var mocks      = globSync('./mocks/**/*.js', { cwd: __dirname }).map(require);
   var proxies    = globSync('./proxies/**/*.js', { cwd: __dirname }).map(require);
-
+apeobacion usuario (eliasnew091@gmail.com)
   app.use(bodyParser.json());
   app.use(bodyParser.urlencoded({
     extended: true
